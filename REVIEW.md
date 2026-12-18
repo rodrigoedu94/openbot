@@ -1,11 +1,11 @@
 # REVIEW.md — openbot
 
-## Revisão com evidências
+## Review evidence
 
-Compare a base do PR com o SHA revisado. Examine os caminhos afetados, inclusive chamadores, testes e configuração. Aplique as regras específicas do repositório e preserve todos os critérios locais de bloqueio e aprovação.
+Compare the base commit with the commit under review. Check the callers, tests and configuration. Follow the local rules for approval and merge.
 
-- Informe o SHA no resumo. Para cada achado, cite o arquivo e a linha alterada, a condição que dispara o problema, o comportamento esperado e o impacto observado ou demonstrável. Mostre como o diff introduz ou agrava a falha.
-- Sustente a conclusão com um teste reproduzível ou um caminho verificável no código. Distinga execução de análise estática. Nunca invente resultados nem exponha credenciais ou dados pessoais. Use valores fictícios nas reproduções.
-- Classifique como **CRITICAL** uma falha grave demonstrada, como acesso indevido, perda de dados ou indisponibilidade. Use **WARNING** para outras regressões concretas e **SUGGESTION** para melhorias opcionais com benefício demonstrável.
-- Agrupe ocorrências pela causa. Confira os comentários anteriores e o SHA atual. Evite repetir alertas, inclusive de outros revisores, ou reabrir problemas corrigidos sem nova evidência.
-- Omita hipóteses sem evidência, preferências de estilo e problemas preexistentes sem relação com o diff. Se faltar contexto essencial, registre a limitação uma vez no resumo. Sem achados novos, responda brevemente.
+- Give the commit SHA in the summary. For each finding, give the file and changed line, the condition, the expected result and the effect. Show how the change causes the problem or makes it worse.
+- Give a test or a code path that shows the problem. Say which tests you ran. Use test data. Do not include secrets or personal data.
+- Use **CRITICAL** for a proven risk of unauthorized access, data loss or a severe outage. Use **WARNING** for other regressions. Use **SUGGESTION** for optional changes with a clear benefit.
+- Group findings by cause. Check earlier comments and the current commit. Do not repeat findings from other reviewers or report a fixed problem without new evidence.
+- Omit unsupported claims, style preferences and unrelated old problems. If you need more information, say so once in the summary. Keep the summary short if there are no new findings.
